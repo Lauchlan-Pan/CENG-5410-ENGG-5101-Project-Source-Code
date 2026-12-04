@@ -1,0 +1,26 @@
+{
+  "G8": {
+    "prediction_method": "shadow",
+    "preload_candidate_count": 8,
+    "preload_placement": "ranked",
+    "send_on_prefill": false,
+    "send_on_decode": true,
+    "prefill_last_token_only": true
+  },
+  "G9": {
+    "prediction_method": "shadow",
+    "preload_candidate_count": 9,
+    "preload_placement": "ranked",
+    "send_on_prefill": false,
+    "send_on_decode": true,
+    "prefill_last_token_only": true
+  },
+  "G10": {
+    "prediction_method": "shadow",
+    "preload_candidate_count": 10,
+    "preload_placement": "ranked",
+    "send_on_prefill": false,
+    "send_on_decode": true,
+    "prefill_last_token_only": true
+  }
+}
